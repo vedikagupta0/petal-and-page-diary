@@ -60,7 +60,6 @@ Both belong to the browser and the site address you open the diary from. A diary
 index.html   the whole app (HTML, CSS, JS, drawn stickers)
 README.md
 LICENSE
-.nojekyll    serve as-is on GitHub Pages
 ```
 
 ## License
